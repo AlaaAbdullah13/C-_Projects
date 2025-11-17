@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/MyTerminalProject.dir/main.cpp.o CMakeFiles/MyTerminalProject.dir/library.cpp.o -o MyTerminalProject 

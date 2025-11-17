@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/alaaabdallah/Vscode_proj/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/MyTerminalProject.dir/main.cpp.o -c /home/alaaabdallah/Vscode_proj/main.cpp",
+  "file": "/home/alaaabdallah/Vscode_proj/main.cpp"
+},
+{
+  "directory": "/home/alaaabdallah/Vscode_proj/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/MyTerminalProject.dir/library.cpp.o -c /home/alaaabdallah/Vscode_proj/library.cpp",
+  "file": "/home/alaaabdallah/Vscode_proj/library.cpp"
+}
+]

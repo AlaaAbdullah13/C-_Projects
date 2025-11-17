@@ -1,0 +1,3 @@
+/home/alaaabdallah/Vscode_proj/build/CMakeFiles/MyTerminalProject.dir
+/home/alaaabdallah/Vscode_proj/build/CMakeFiles/edit_cache.dir
+/home/alaaabdallah/Vscode_proj/build/CMakeFiles/rebuild_cache.dir
